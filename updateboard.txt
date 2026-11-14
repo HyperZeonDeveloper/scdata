@@ -1,9 +1,6 @@
 betaV.81
 
 New Lobby Revamp - New items - more entiys - shop
-
-- fixed button issues
-
-- backrooms v2
-
-- new hypersengine
+- fixed button issues - fixed photon issues
+- backrooms v2 - Forest v3
+- new hypersengine - interaction physics
